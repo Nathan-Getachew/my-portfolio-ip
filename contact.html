@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Me - Nathan Getachew</title>
+</head>
+<body>
+  <header>
+    <h1>Nathan Getachew</h1>
+    <p>Software Engineering Student</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="skills.html">Skills &amp; Education</a></li>
+        <li><a href="projects.html">Projects &amp; Achievements</a></li>
+        <li><a href="media.html">My Media &amp; Interests</a></li>
+        <li><a href="contact.html">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Details</legend>
+
+          <p>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" minlength="2" required>
+          </p>
+
+          <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+          </p>
+
+          <p>
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="0911223344">
+          </p>
+
+          <p>
+            <label for="date">Preferred Date:</label><br>
+            <input type="date" id="date" name="date">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Message</legend>
+
+          <p>
+            <label for="reason">Topic:</label><br>
+            <select id="reason" name="reason" required>
+              <option value="">-- Select a topic --</option>
+              <option value="study">Study Group</option>
+              <option value="project">Project Help</option>
+              <option value="hello">Say Hello</option>
+            </select>
+          </p>
+
+          <p>Reply via:</p>
+          <p>
+            <input type="radio" id="reply-email" name="reply" value="email" checked>
+            <label for="reply-email">Email</label>
+
+            <input type="radio" id="reply-phone" name="reply" value="phone">
+            <label for="reply-phone">Phone</label>
+          </p>
+
+          <p>
+            <input type="checkbox" id="updates" name="updates">
+            <label for="updates">Send me project updates</label>
+          </p>
+
+          <p>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="40" minlength="10" required></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 Nathan Getachew</p>
+  </footer>
+</body>
+</html>
